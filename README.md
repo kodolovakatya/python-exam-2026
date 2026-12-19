@@ -27,5 +27,3 @@ python3 task1_n_runs.py assembly.fa
 python3 task2_hwe.py population.vcf
 ```
 
-Оба задания выполнены на Python 3 без использования
-сторонних библиотек и проверены на данных из архива.
